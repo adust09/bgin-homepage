@@ -80,14 +80,15 @@ const PRIORITY: Record<string, HubSchedule> = {
       {
         when: "30 Nov 2026",
         what: "BSAQ2026 domestic workshop, University of Tokyo (program, in Japanese)",
-        current: true,
+        done: true,
       },
       { when: "Nov 2026", what: "Testbed harness, node-host call, COI policy" },
       {
         when: "13 Dec 2026",
-        what: "SSR workshop — call-text package and “PQC-ready chain” definition",
+        what: "PQC for Blockchains workshop with SSR 2026, Baltimore: overview of discussions, panels toward the specification and a “PQC-ready chain” definition",
+        current: true,
       },
-      { when: "Jan 2027", what: "Applications open (planned by the host)" },
+      { when: "Feb 2027", what: "Call text (planned by the host)" },
       { when: "2027–28", what: "Evaluation rounds → BGIN Standard → ISO/TC 307" },
     ],
     meetings: [
@@ -119,14 +120,16 @@ const PRIORITY: Record<string, HubSchedule> = {
       {
         type: "other",
         typeLabel: "Workshop",
-        title: "SSR 2026 co-located PQC workshop",
+        title: "PQC for Blockchains workshop, co-located with SSR 2026",
         when: "13 Dec 2026 · Baltimore",
         plan: [
-          "Rubric v1 and the working definition of a “PQC-ready chain”.",
-          "Call-text input package handed to the host ahead of the planned January 2027 opening.",
+          "Overview of discussions to date; the slides are on this hub.",
+          "Reviewed papers, work-in-progress and short talks.",
+          "Two panels: expectations from the public and standards; technologies in scope, evaluation criteria and the working definition of a “PQC-ready chain”.",
         ],
-        href: PQC_COMPETITION_REPO + "/blob/main/workshops/ROADMAP.md",
+        href: "https://ssresearch26.umbc.edu/call-for-papers/pqc-workshop/",
         external: true,
+        priority: true,
       },
       {
         type: "wg",
@@ -312,13 +315,13 @@ export function getSiteUpcomingMeetings(): MeetingItem[] {
     {
       type: "other",
       typeLabel: "Workshop",
-      title: "BSAQ2026 — Program (in Japanese)",
-      when: "30 Nov 2026 · Tokyo, Komaba",
+      title: "PQC for Blockchains workshop, co-located with SSR 2026",
+      when: "13 Dec 2026 · Baltimore",
       plan: [
-        "Domestic workshop on securing blockchain systems in the quantum-computing era, co-organized by the University of Tokyo IIS and BGIN.",
-        "Program is posted. In person only. No pre-registration. The program is in Japanese.",
+        "Overview of discussions to date, reviewed papers and talks, and two panels toward the PQC Migration Prize specification.",
+        "The overview slides are on the PQC Migration project hub.",
       ],
-      href: "/events/20261130-bsaq2026",
+      href: "/projects/pqc-migration",
       priority: true,
     },
     {
