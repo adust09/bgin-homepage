@@ -1580,6 +1580,21 @@ export const documents: Document[] = [
     relatedProjectSlugs: ["pqc-migration"],
   },
   {
+    id: "SSR26_slides_01",
+    title:
+      "SSR 2026 PQC Workshop Slides: Overview of Discussions to Date, from Scene-Setting to a Competition Specification",
+    path: "meeting-reports/ssr26/SSR26_PQC_Overview_of_Discussions_Slides.pdf",
+    where: "Other",
+    when: "2026/12",
+    author: "IKP",
+    language: "EN",
+    what: "other",
+    themes: ["pqc"],
+    summary:
+      "Overview deck presented at the Post-Quantum Cryptography for Blockchains workshop co-located with SSR 2026 (13 Dec 2026, Baltimore): the discussions from GDC26, Block 15 and BSAQ2026, where the field stands, and what the group still has to do toward the PQC Migration Prize specification.",
+    relatedProjectSlugs: ["pqc-migration"],
+  },
+  {
     id: "GDC26_slides_04",
     title:
       "GDC26 Scene-setting Slides: When ECC and RSA Break — Urgency of Migrating to Post-Quantum Cryptography (Google Quantum AI)",

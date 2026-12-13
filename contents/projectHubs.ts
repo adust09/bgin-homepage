@@ -113,13 +113,13 @@ export const projectHubs: ProjectHub[] = [
     overview:
       "BGIN coordinates multi-stakeholder dialogue on how DLT stacks, wallets, and operators migrate to post-quantum cryptography without inventing new algorithms. Work focuses on crypto-agility patterns, staged rollout, deployment gaps, and neutral measurement. Since September 2026 the workstream also carries BGIN’s coordination role for the Japan-hosted PQC Migration Prize (2026–2028): forming the evaluation committee, drafting the evaluation metrics and rubric, specifying a neutral crypto-agility testbed, and running a six-workshop series (Sep 2026 → Feb 2027) that feeds the host’s call text. BGIN does not select algorithms and does not run the competition.",
     statusText:
-      "The GDC26 Geneva breakout (3 Sep 2026) produced a Chatham House meeting report and session slides. The public coordination repository for the PQC Migration Prize opened in September 2026: governance, core outcomes (O1–O6), a 22-metric evaluation register, testbed scheme and harness specifications, and the workshop roadmap are all published as draft v0 for open review. The evaluation committee is forming — nominations are open, and the competition’s public discussion has its own category on the BGIN Discourse. Block 15 (15–16 Oct 2026, Washington, D.C.) was the second workshop anchor; the two PQC Migration session reports are posted below as final, and the keynote report as a draft for working-group review. The SSR-co-located workshop on 13 Dec 2026 targets the call-text input package and a working definition of a “PQC-ready chain”. Earlier Block 12–14 reports remain on this hub.",
+      "The GDC26 Geneva breakout (3 Sep 2026) produced a Chatham House meeting report and session slides. The public coordination repository for the PQC Migration Prize opened in September 2026: governance, core outcomes (O1–O6), a 22-metric evaluation register, testbed scheme and harness specifications, and the workshop roadmap are all published as draft v0 for open review. The evaluation committee is forming — nominations are open, and the competition’s public discussion has its own category on the BGIN Discourse. Block 15 (15–16 Oct 2026, Washington, D.C.) was the second workshop anchor; the two PQC Migration session reports are posted below as final, and the keynote report as a draft for working-group review. BSAQ2026 followed in Tokyo on 30 November; its record is with the working group for confirmation. The Post-Quantum Cryptography for Blockchains workshop, co-located with SSR 2026, is held on 13 Dec 2026 in Baltimore. It opens with an overview of the discussions to date (slides posted below), then reviewed papers, work-in-progress and short talks, and two panels that work toward the competition specification and a working definition of a “PQC-ready chain”. A record of the day follows. Earlier Block 12–14 reports remain on this hub.",
     deliverables: [
       "Practical guidance on PQC migration for blockchain stacks",
       "Crypto-agility architecture patterns (hybrid / algorithm agility)",
       "Evaluation framework for the PQC Migration Prize — metrics register, rubric, and a “PQC-ready chain” definition in standards-ready vocabulary",
       "Neutral, reproducible testbed evidence (BSafe.network concept) on pre-existing NIST-class signature schemes in Bitcoin- and Ethereum-mappable configurations",
-      "Call-text inputs delivered to the host (METI/NEDO) ahead of the planned January 2027 opening",
+      "Call-text inputs delivered to the host (METI/NEDO) ahead of the call text planned from February 2027",
       "Session outcomes and meeting reports from Block, GDC, and workshop meetings",
     ],
     themes: ["pqc", "privacy"],
@@ -132,9 +132,24 @@ export const projectHubs: ProjectHub[] = [
       label: "Competition repository",
       href: PQC_COMPETITION_REPO,
     },
-    latestDocumentTitle: "BSAQ2026 program (in Japanese)",
-    nextMilestone: "BSAQ2026, 30 Nov, Tokyo (program, in Japanese)",
+    latestDocumentTitle: "SSR 2026 PQC workshop: overview of discussions to date (slides)",
+    nextMilestone: "PQC for Blockchains workshop with SSR 2026, 13 Dec, Baltimore",
     documents: [
+      {
+        type: "Slides",
+        title:
+          "SSR 2026 PQC workshop: Overview of Discussions to Date, from Scene-Setting to a Competition Specification",
+        when: "2026/12",
+        href: documentHref(
+          "meeting-reports/ssr26/SSR26_PQC_Overview_of_Discussions_Slides.pdf"
+        ),
+      },
+      {
+        type: "Program",
+        title: "PQC for Blockchains workshop, co-located with SSR 2026, Baltimore, 13 December",
+        when: "2026/12",
+        href: "https://ssresearch26.umbc.edu/call-for-papers/pqc-workshop/",
+      },
       {
         type: "Program",
         title: "BSAQ2026 program, Tokyo, 30 November (in Japanese)",
@@ -264,11 +279,11 @@ export const projectHubs: ProjectHub[] = [
     relatedInitiatives: [
       {
         title: "PQC Migration Prize Competition (METI/NEDO, 2026–2028)",
-        body: "Internationally open prize on PQC migration and advanced key management for public blockchains, hosted and funded by the Japanese Government (METI/NEDO) — not by BGIN. Not a call for new PQC algorithms: schemes come from the NIST process, and NIST remains the primitive authority. Applications are planned to open in January 2027; winner selection is provisional (mid-September 2028 per the July 2026 community briefing; March 2029 per the GDC26 meeting report) until the host publishes the call. Intended path: competition evaluation → BGIN Standard → ISO/TC 307 → Japan’s crypto-asset security criteria.",
+        body: "Internationally open prize on PQC migration and advanced key management for public blockchains, hosted and funded by the Japanese Government (METI/NEDO) — not by BGIN. Not a call for new PQC algorithms: schemes come from the NIST process, and NIST remains the primitive authority. Call text is planned from February 2027 per the SSR workshop page (earlier roadmaps said January); winner selection is provisional (mid-September 2028 per the July 2026 community briefing; March 2029 per the GDC26 meeting report) until the host publishes the call. Intended path: competition evaluation → BGIN Standard → ISO/TC 307 → Japan’s crypto-asset security criteria.",
       },
       {
         title: "SSR 2026 co-located PQC workshop (13 Dec 2026, Baltimore)",
-        body: "Research venue with a separate PC/paper process. The target window for the competition’s call-text input package and the “PQC-ready chain” definition; shown for coordination context only.",
+        body: "Post-Quantum Cryptography for Blockchains workshop at the Hilton Baltimore Inner Harbor: a research venue with its own program committee and paper process, separate from the competition’s evaluation committee. The day runs from an overview of discussions to date through reviewed papers and talks to two panels, on expectations from the public and standards and on technologies in scope and evaluation criteria. The overview slides are in the documents list above.",
       },
       {
         title: "Ecosystem calendar around Block 15",
@@ -279,7 +294,7 @@ export const projectHubs: ProjectHub[] = [
       "Nominate an evaluation-committee member — including yourself — via the repository issue template; conflict-of-interest disclosure follows the published policy",
       "Propose or challenge a metric, or argue a scheme scope ruling (C-01…C-06), in the repository or on Discourse",
       "Offer a testbed node — universities and neutral labs host BSafe.network evaluation nodes, separated from judging",
-      "Bring comments, corrections, and proposed “PQC-ready chain” definitions to the GDC26 report thread and to the Block 15 PQC sessions (15 Oct)",
+      "Bring comments, corrections, and proposed “PQC-ready chain” definitions to the competition category on Discourse, following the SSR 2026 workshop overview (13 Dec)",
       "Work on Discourse (IKP and the competition category) — open to anyone, no membership required",
     ],
     listed: true,

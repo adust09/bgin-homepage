@@ -87,12 +87,12 @@ export default function Home() {
             >
               News
             </Link>
-            . The next workshop is BSAQ2026 in Tokyo on 30 November.{" "}
+            . The PQC for Blockchains workshop, co-located with SSR 2026, is in Baltimore on 13 December.{" "}
             <Link
-              href="/events/20261130-bsaq2026"
+              href="/projects/pqc-migration"
               className="text-blue-800 underline font-medium"
             >
-              Program (in Japanese)
+              Overview slides on the PQC Migration hub
             </Link>
             .
           </p>
