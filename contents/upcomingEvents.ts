@@ -34,7 +34,12 @@ export const upcomingBlockConference: {
   location: string;
   link: string | null;
   thumbnail?: string;
-} | null = null;
+} | null = {
+  title: "BGIN Block #16 Meeting",
+  date: "February 26 - 27, 2027",
+  location: "Shibuya, Tokyo",
+  link: "/events/20270226-block16",
+};
 
 export const upcomingLayer2Meetup = {
   title: "Layer2 Meetup",

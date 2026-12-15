@@ -133,7 +133,7 @@ export const projectHubs: ProjectHub[] = [
       href: PQC_COMPETITION_REPO,
     },
     latestDocumentTitle: "SSR 2026 PQC workshop: overview of discussions to date (slides)",
-    nextMilestone: "PQC for Blockchains workshop with SSR 2026, 13 Dec, Baltimore",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Slides",
@@ -325,7 +325,7 @@ export const projectHubs: ProjectHub[] = [
     workingFolder:
       "https://drive.google.com/drive/folders/1wOoJNpeTvJ1VEPoJXgDUZ8ebysn0efWK?usp=drive_link",
     latestDocumentTitle: "Accountable Wallet (published package)",
-    nextMilestone: "Block 15 held (Oct 2026)",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Published",
@@ -399,7 +399,7 @@ export const projectHubs: ProjectHub[] = [
     workingFolder:
       "https://drive.google.com/drive/folders/1erhESSrRUPT4uuI74m_XMlfyyrKWhOnb",
     latestDocumentTitle: "Block 15 session report (draft for working-group review)",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -452,7 +452,7 @@ export const projectHubs: ProjectHub[] = [
     workingFolder:
       "https://drive.google.com/drive/folders/1A2aRasX47J7BNEQG_j1rlujUlSuz8KhI?usp=sharing",
     latestDocumentTitle: "Block 15 session report",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -524,11 +524,11 @@ export const projectHubs: ProjectHub[] = [
     ],
     themes: ["cybersecurity"],
     discourseUrl: WG_META.cs.discourseUrl,
-    secondaryCta: { label: "Block 15", href: "/events/20261015-block15" },
+    secondaryCta: { label: "Block 16", href: "/events/20270226-block16" },
     workingFolder:
       "https://drive.google.com/drive/folders/1UFTRJsSyhKqRelAnet86UsTH1si53Sia?usp=drive_link",
     latestDocumentTitle: "Block 15 session report (draft for working-group review)",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -587,7 +587,7 @@ export const projectHubs: ProjectHub[] = [
     participateBullets: [
       "Read the August 2025 framework PDF and raise issues on Discourse (no membership)",
       "Join CS WG sessions linked under Upcoming meetings",
-      "Contribute at Block 15",
+      "Contribute at Block 16",
     ],
     listed: true,
   },
@@ -616,7 +616,7 @@ export const projectHubs: ProjectHub[] = [
       href: "/news/260902-gdc26-vulnerability-handling",
     },
     latestDocumentTitle: "Block 15 session report (draft for working-group review)",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -651,7 +651,7 @@ export const projectHubs: ProjectHub[] = [
     participateBullets: [
       "Discuss scope and risks on Discourse — open to anyone",
       "Read the related Framework hub first",
-      "Read the GDC26 meeting report and continue at Block 15",
+      "Read the GDC26 meeting report and continue at Block 16",
     ],
     listed: true,
   },
@@ -680,7 +680,7 @@ export const projectHubs: ProjectHub[] = [
       href: "/news/260903-gdc26-wallet-security-assurance",
     },
     latestDocumentTitle: "Block 15 session report (draft for working-group review)",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -747,7 +747,7 @@ export const projectHubs: ProjectHub[] = [
       "cybersecurity-information-sharing",
     ],
     participateBullets: [
-      "Read the GDC26 meeting report and continue at Block 15",
+      "Read the GDC26 meeting report and continue at Block 16",
       "Review Block 14 ST/PP materials before commenting",
       "Raise evaluation / scope issues on CS Discourse",
     ],
@@ -774,7 +774,7 @@ export const projectHubs: ProjectHub[] = [
       href: "https://drive.google.com/drive/folders/15LAJyJhgPrkcDd4qzGnwhaFjtI54jssH?usp=drive_link",
     },
     latestDocumentTitle: "Block 15 session report (draft for working-group review)",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -811,7 +811,7 @@ export const projectHubs: ProjectHub[] = [
       href: "https://drive.google.com/drive/folders/15LAJyJhgPrkcDd4qzGnwhaFjtI54jssH?usp=drive_link",
     },
     latestDocumentTitle: "Block 15 session report (draft for working-group review)",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -854,7 +854,7 @@ export const projectHubs: ProjectHub[] = [
     workingFolder:
       "https://drive.google.com/drive/u/0/folders/1o9DRR9o_SxfukO7r5kmSvA_IlqD94Z9Z",
     latestDocumentTitle: "Block 15 session report (draft for working-group review)",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -897,7 +897,7 @@ export const projectHubs: ProjectHub[] = [
       href: "https://drive.google.com/drive/folders/1xlDWwnL3lotlW8Uqa_zH4HGCrdhgAygp?usp=drive_link",
     },
     latestDocumentTitle: "Block 15 session report (draft for working-group review)",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -958,7 +958,7 @@ export const projectHubs: ProjectHub[] = [
       href: "https://drive.google.com/drive/folders/1xlDWwnL3lotlW8Uqa_zH4HGCrdhgAygp?usp=drive_link",
     },
     latestDocumentTitle: "Block 15 session report (draft for working-group review)",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -1000,7 +1000,7 @@ export const projectHubs: ProjectHub[] = [
       href: "https://drive.google.com/drive/folders/1xlDWwnL3lotlW8Uqa_zH4HGCrdhgAygp?usp=drive_link",
     },
     latestDocumentTitle: "Block 15 session report (draft for working-group review)",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -1047,7 +1047,7 @@ export const projectHubs: ProjectHub[] = [
     workingFolder:
       "https://drive.google.com/drive/folders/1-ngWvRGQ_5N36Mr0Pgh119tGIGmCExSu?usp=drive_link",
     latestDocumentTitle: "Block 15 session report (draft for working-group review)",
-    nextMilestone: "Block 15 report review — comments on Discourse",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Meeting report",
@@ -1083,7 +1083,7 @@ export const projectHubs: ProjectHub[] = [
       label: "Discourse",
       href: WG_META.agentic.discourseUrl,
     },
-    nextMilestone: "Block 15 held (Oct 2026)",
+    nextMilestone: "Block 16 (26–27 Feb 2027, Shibuya, Tokyo)",
     documents: [
       {
         type: "Reference",

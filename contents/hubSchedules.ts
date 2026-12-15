@@ -8,6 +8,7 @@ import {
 import { mergeBlock15Meetings } from "@/lib/block15-hub-meetings";
 
 const BLOCK15 = "/events/20261015-block15";
+const BLOCK16 = "/events/20270226-block16";
 
 export interface HubSchedule {
   roadmap: RoadmapItem[];
@@ -17,12 +18,12 @@ export interface HubSchedule {
 function defaultRoadmap(nextMilestone?: string): RoadmapItem[] {
   return [
     { when: "2025–26", what: "Block sessions & drafts", done: true },
+    { when: "Oct 2026", what: "Block 15 (Washington, D.C.)", done: true },
     {
-      when: "Oct 2026",
-      what: nextMilestone ?? "Block 15",
+      when: "Feb 2027",
+      what: nextMilestone ?? "Block 16 (Shibuya, Tokyo)",
       current: true,
     },
-    { when: "2027", what: "Follow-on deliverables" },
   ];
 }
 
@@ -32,14 +33,14 @@ function defaultMeetings(hub: ProjectHub): MeetingItem[] {
     {
       type: "block",
       typeLabel: "Block meeting",
-      title: "BGIN Block 15",
-      when: "15–16 Oct 2026 · Washington, D.C.",
+      title: "BGIN Block 16",
+      when: "26–27 Feb 2027 · Shibuya, Tokyo",
       plan: [
         "Advance this project’s open questions using the latest drafts and prior Block outcomes.",
         "Collect stakeholder feedback and assign owners for next deliverables.",
-        "Confirm materials and contributors for the Block 15 program.",
+        "Confirm materials and contributors for the Block 16 program as sessions are set.",
       ],
-      href: BLOCK15,
+      href: BLOCK16,
       priority: true,
     },
     {
@@ -49,7 +50,7 @@ function defaultMeetings(hub: ProjectHub): MeetingItem[] {
       when: "Announced on Discourse",
       plan: [
         "Review open comments on the latest draft or meeting report.",
-        "Prep agenda items and contributors for Block 15.",
+        "Prep agenda items and contributors for Block 16.",
         "Coordinate cross-WG handoffs where needed.",
       ],
       href: hub.discourseUrl,
@@ -296,16 +297,60 @@ function closeFinishedBlock15(item: RoadmapItem): RoadmapItem {
   return { ...item, current: false, done: true };
 }
 
+function block16Meeting(): MeetingItem {
+  return {
+    type: "block",
+    typeLabel: "Block meeting",
+    title: "BGIN Block 16",
+    when: "26–27 Feb 2027 · Shibuya, Tokyo",
+    plan: [
+      "Advance this project’s open questions using the latest drafts and prior Block outcomes.",
+      "Collect stakeholder feedback and assign owners for next deliverables.",
+      "Confirm materials and contributors for the Block 16 program as sessions are set.",
+    ],
+    href: BLOCK16,
+    priority: true,
+  };
+}
+
+function withBlock16Roadmap(roadmap: RoadmapItem[]): RoadmapItem[] {
+  const closed = roadmap.map(closeFinishedBlock15).map((item) => {
+    if (!item.current) return item;
+    if (/SSR 2026|13 Dec 2026|PQC for Blockchains workshop/.test(item.what)) {
+      return { ...item, current: false, done: true };
+    }
+    return item;
+  });
+  const hasBlock16 = closed.some((item) => /Block 16/.test(item.what));
+  if (hasBlock16) {
+    return closed.map((item) =>
+      /Block 16/.test(item.what) ? { ...item, current: true, done: false } : item
+    );
+  }
+  return [
+    ...closed,
+    {
+      when: "Feb 2027",
+      what: "Block 16 (Shibuya, Tokyo)",
+      current: true,
+    },
+  ];
+}
+
 export function getHubSchedule(hub: ProjectHub): HubSchedule {
   const base = PRIORITY[hub.slug] ?? {
     roadmap: defaultRoadmap(hub.nextMilestone),
     meetings: defaultMeetings(hub),
   };
+  const meetings = mergeBlock15Meetings(base.meetings, hub.slug).filter(
+    (meeting) => !meeting.href.includes("/events/20261015-block15")
+  );
+  const withoutOldBlock16 = meetings.filter(
+    (meeting) => !meeting.href.includes("/events/20270226-block16")
+  );
   return {
-    roadmap: base.roadmap.map(closeFinishedBlock15),
-    meetings: mergeBlock15Meetings(base.meetings, hub.slug).filter(
-      (meeting) => !meeting.href.includes("/events/20261015-block15")
-    ),
+    roadmap: withBlock16Roadmap(base.roadmap),
+    meetings: [block16Meeting(), ...withoutOldBlock16],
   };
 }
 
@@ -313,15 +358,15 @@ export function getHubSchedule(hub: ProjectHub): HubSchedule {
 export function getSiteUpcomingMeetings(): MeetingItem[] {
   return [
     {
-      type: "other",
-      typeLabel: "Workshop",
-      title: "PQC for Blockchains workshop, co-located with SSR 2026",
-      when: "13 Dec 2026 · Baltimore",
+      type: "block",
+      typeLabel: "Block meeting",
+      title: "BGIN Block 16",
+      when: "26–27 Feb 2027 · Shibuya, Tokyo",
       plan: [
-        "Overview of discussions to date, reviewed papers and talks, and two panels toward the PQC Migration Prize specification.",
-        "The overview slides are on the PQC Migration project hub.",
+        "Hybrid Block meeting at Shibuya Parco DG Bldg. (same venue as Block 12 and Block 14).",
+        "Program and registration details will be posted on the event page as they are confirmed.",
       ],
-      href: "/projects/pqc-migration",
+      href: "/events/20270226-block16",
       priority: true,
     },
     {
