@@ -15,6 +15,11 @@ import {
   BLOCK15_PAGE,
   isBlock15KeyHub,
 } from "@/contents/block15Promo";
+import {
+  BLOCK16_META,
+  BLOCK16_PAGE,
+  showBlock16NextEvent,
+} from "@/contents/block16Promo";
 import { discourseGuideHref } from "@/contents/discourse";
 import { getWgIdentity } from "@/contents/wgIdentity";
 import DiscourseGuideLink from "@/components/DiscourseGuideLink";
@@ -104,12 +109,21 @@ export default function ProjectHubPage({
               </a>
             )}
           </div>
-          {isBlock15KeyHub(hub.slug) && (
+          {showBlock16NextEvent(hub.slug) && (
             <p className="mt-3 text-sm text-gray-600">
-              Block 15 was held {BLOCK15_META.when} in {BLOCK15_META.where}.{" "}
-              <Link href={BLOCK15_PAGE} className="text-blue-700 underline">
+              <span className="font-semibold text-gray-900">Next event:</span>{" "}
+              Block 16 · {BLOCK16_META.when} · {BLOCK16_META.where}.{" "}
+              <Link href={BLOCK16_PAGE} className="text-blue-700 underline">
                 Event page
               </Link>
+              {isBlock15KeyHub(hub.slug) && (
+                <>
+                  {" · "}
+                  <Link href={BLOCK15_PAGE} className="text-blue-700 underline">
+                    Block 15 record ({BLOCK15_META.when})
+                  </Link>
+                </>
+              )}
             </p>
           )}
         </div>
@@ -325,7 +339,7 @@ export default function ProjectHubPage({
               {(hub.participateBullets ?? [
                 "Work on Discourse — open to anyone, no membership required",
                 "Review the latest documents and comment on open issues",
-                "Contribute at Block 15 and related meetings listed above",
+                "Contribute at Block 16 and related meetings listed above",
               ]).map((bullet) => (
                 <li key={bullet}>{bullet}</li>
               ))}
@@ -361,8 +375,8 @@ export default function ProjectHubPage({
                 Open this WG ↗
               </a>
               {" · "}
-              <Link href={BLOCK15_PAGE} className="text-blue-700 underline">
-                Block 15
+              <Link href={BLOCK16_PAGE} className="text-blue-700 underline">
+                Block 16
               </Link>
             </p>
           </section>

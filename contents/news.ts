@@ -10,6 +10,16 @@ export interface NewsItem {
 
 export const allNews: NewsItem[] = [
   {
+    id: "30",
+    title: "Block 16 event page is now open (26–27 Feb 2027, Shibuya)",
+    description:
+      "BGIN Block 16 will be held on 26–27 February 2027 at Shibuya Parco DG Bldg. in Tokyo — the same venue as Block 12 and Block 14. The event page is live; program and registration details will follow.",
+    date: "2026-12-15T17:00:00",
+    link: "/news/261215-block16-page-open",
+    tags: ["Conference", "Event", "Latest"],
+    image: "/images/Events/venue/Shibuya_Crossing.jpeg",
+  },
+  {
     id: "29",
     title: "Block 15 meeting reports posted for working-group review",
     description:

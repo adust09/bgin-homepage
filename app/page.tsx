@@ -80,19 +80,19 @@ export default function Home() {
         <SectionTitle title="Next activities" />
         <div className="w-full max-w-5xl m-auto px-6 xl:px-0 mt-6 space-y-3">
           <p className={`${CUSTOM_STYLES.DESCRIPTION} text-black mb-4`}>
-            GDC 2026 wrap and session records are in{" "}
+            Next Block meeting is{" "}
+            <Link
+              href="/events/20270226-block16"
+              className="text-blue-800 underline font-medium"
+            >
+              Block 16
+            </Link>{" "}
+            in Shibuya, Tokyo (26–27 Feb 2027). GDC 2026 wrap and session records remain in{" "}
             <Link
               href="/news/260904-gdc26-wrap"
               className="text-blue-800 underline font-medium"
             >
               News
-            </Link>
-            . The PQC for Blockchains workshop, co-located with SSR 2026, is in Baltimore on 13 December.{" "}
-            <Link
-              href="/projects/pqc-migration"
-              className="text-blue-800 underline font-medium"
-            >
-              Overview slides on the PQC Migration hub
             </Link>
             .
           </p>
@@ -112,7 +112,7 @@ export default function Home() {
         <SectionTitle title="Key projects now" />
         <div className="w-full max-w-5xl m-auto px-6 xl:px-0 mt-4 mb-2">
           <p className={`${CUSTOM_STYLES.DESCRIPTION} text-black`}>
-            Priority hubs from Block 15 and ongoing standards work. Open a hub
+            Priority hubs toward Block 16 and ongoing standards work. Open a hub
             for status, documents, and how to contribute.
           </p>
         </div>
@@ -146,7 +146,7 @@ export default function Home() {
       </div>
 
       <div className={`${CUSTOM_STYLES.SECTION_CONTAINER.BLUE} items-start`}>
-        <SectionTitle title="Latest news" />
+        <SectionTitle title="What's New" />
         <div className="w-full max-w-5xl m-auto px-6 xl:px-0 mt-2 mb-6">
           <p className="text-sm text-gray-700">
             Announcements and updates. For documents to cite, use{" "}

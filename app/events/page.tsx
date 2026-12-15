@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Image from "next/image";
 import Link from "next/link";
+import { BLOCK16_PAGE } from "@/contents/block16Promo";
 
 export default function EventsPage() {
   // Define consistent colors for each event type
@@ -42,18 +43,18 @@ export default function EventsPage() {
     omitRegister?: boolean;
   }> = [
     {
-      id: "bsaq2026",
-      title: "BSAQ2026 — Program (in Japanese)",
-      date: "2026 Nov. 30",
-      time: "In person · Tokyo",
-      type: "Workshop",
+      id: "block16",
+      title: "BGIN Block #16 Meeting",
+      date: "2027 Feb. 26 - 27",
+      time: "9:00 - 17:00",
+      type: "Block Conference",
       description:
-        "Domestic workshop on securing blockchain systems in the quantum-computing era, co-organized by the University of Tokyo IIS and BGIN. The program is posted. In person only. No pre-registration. The program is in Japanese.",
-      link: "/events/20261130-bsaq2026",
-      detailsLabel: "Program (in Japanese)",
+        "BGIN Block 16 returns to Tokyo at Shibuya Parco DG Bldg. (same venue as Block 12 and Block 14). Hybrid meeting — remote participation available. Program and registration opening soon.",
+      link: BLOCK16_PAGE,
+      color: eventTypeColors["Block Conference"],
+      venue: "Shibuya Parco DG Bldg., Tokyo",
       omitRegister: true,
-      color: eventTypeColors["Workshop"],
-      venue: "University of Tokyo, Komaba Research Campus",
+      image: "/images/Events/venue/Shibuya_Crossing.jpeg",
     },
   ];
 
