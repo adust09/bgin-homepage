@@ -1595,6 +1595,48 @@ export const documents: Document[] = [
     relatedProjectSlugs: ["pqc-migration"],
   },
   {
+    id: "BSAQ2026_mr_01",
+    title: "BSAQ 2026 Workshop Record",
+    path: "meeting-reports/bsaq2026/BSAQ2026_Workshop_Record.pdf",
+    where: "Other",
+    when: "2026/11",
+    author: "IKP",
+    language: "EN",
+    what: "meeting_report",
+    themes: ["pqc"],
+    summary:
+      "Record of the Workshop on Technologies for Securing Blockchain Systems in the Age of Quantum Computers (BSAQ2026, 30 Nov 2026, Komaba Research Campus), co-organized by the University of Tokyo IIS and BGIN. Draft, prepared under the Chatham House Rule. Agreements are candidates until the working group confirms them.",
+    relatedProjectSlugs: ["pqc-migration"],
+  },
+  {
+    id: "SSR26_mr_01",
+    title: "SSR 2026 PQC Workshop Record: PQC for Blockchains (PQC4B)",
+    path: "meeting-reports/ssr26/SSR26_PQC4B_Workshop_Record.pdf",
+    where: "Other",
+    when: "2026/12",
+    author: "IKP",
+    language: "EN",
+    what: "meeting_report",
+    themes: ["pqc"],
+    summary:
+      "Record of the Post-Quantum Cryptography for Blockchains workshop co-located with SSR 2026 (13 Dec 2026, Baltimore). Draft, prepared under the Chatham House Rule from the public programme and the speaker-labelled transcript of the room recording. Agreements are candidates until the working group confirms them.",
+    relatedProjectSlugs: ["pqc-migration"],
+  },
+  {
+    id: "SSR26_mr_02",
+    title: "SSR 2026 PQC Workshop Record: BSAQ 2026 and PQC4B (combined)",
+    path: "meeting-reports/ssr26/SSR26_PQC4B_Combined_Workshop_Record_BSAQ2026.pdf",
+    where: "Other",
+    when: "2026/12",
+    author: "IKP",
+    language: "EN",
+    what: "meeting_report",
+    themes: ["pqc"],
+    summary:
+      "One record of the two workshops, BSAQ 2026 (30 Nov 2026) and PQC4B (13 Dec 2026), in the form of the BSAQ 2026 IKP record. Draft, prepared under the Chatham House Rule. Agreements are candidates until the working group confirms them.",
+    relatedProjectSlugs: ["pqc-migration"],
+  },
+  {
     id: "GDC26_slides_04",
     title:
       "GDC26 Scene-setting Slides: When ECC and RSA Break — Urgency of Migrating to Post-Quantum Cryptography (Google Quantum AI)",
