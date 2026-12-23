@@ -1623,20 +1623,6 @@ export const documents: Document[] = [
     relatedProjectSlugs: ["pqc-migration"],
   },
   {
-    id: "SSR26_mr_02",
-    title: "SSR 2026 PQC Workshop Record: BSAQ 2026 and PQC4B (combined)",
-    path: "meeting-reports/ssr26/SSR26_PQC4B_Combined_Workshop_Record_BSAQ2026.pdf",
-    where: "Other",
-    when: "2026/12",
-    author: "IKP",
-    language: "EN",
-    what: "meeting_report",
-    themes: ["pqc"],
-    summary:
-      "One record of the two workshops, BSAQ 2026 (30 Nov 2026) and PQC4B (13 Dec 2026), in the form of the BSAQ 2026 IKP record. Draft, prepared under the Chatham House Rule. Agreements are candidates until the working group confirms them.",
-    relatedProjectSlugs: ["pqc-migration"],
-  },
-  {
     id: "GDC26_slides_04",
     title:
       "GDC26 Scene-setting Slides: When ECC and RSA Break — Urgency of Migrating to Post-Quantum Cryptography (Google Quantum AI)",
